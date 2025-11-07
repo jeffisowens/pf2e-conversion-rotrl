@@ -1,5 +1,19 @@
 ## A Foundry VTT module containing PF2e conversions for Rise of the Runelords PF2e Conversion
 
+### **⚠️ Foundry v13 Fork Notice**
+
+**This is a fork of the original module updated for Foundry VTT v13 compatibility.**
+
+- **Original Module:** Created by [JamzTheMan](https://github.com/JamzTheMan/pf2e-conversion-rotrl)
+- **This Fork:** Maintained by Jeff Owens
+- **Minimum Foundry Version:** v13
+- **Verified Foundry Version:** v13
+- **PF2e System:** Compatible with current PF2e system for v13
+
+**Important:** If you're running Foundry v10-v12, please use the [original module](https://github.com/JamzTheMan/pf2e-conversion-rotrl) instead.
+
+* * *
+
 ### *This is an Unofficial conversion...*
 
 Based on work done by volunteers at [A Series of Dice Based Events - RiseOfTheRunelords](https://github.com/A-Series-of-Dice-Based-Events/RiseOfTheRunelords)
@@ -9,7 +23,7 @@ For more information or to contribute, join us in the [A Series of Dice-Based Ev
 ### To manually install this Add-On Module:
 
 1. Click Install Module
-2. Paste the the following into the Manifest URL: `https://github.com/JamzTheMan/pf2e-conversion-rotrl/releases/latest/download/module.json`
+2. Paste the following into the Manifest URL: `https://github.com/jeffisowens/pf2e-conversion-rotrl/releases/latest/download/module.json`
 3. Click Install
 
 ![](docs/install-module.webp)
@@ -18,7 +32,7 @@ For more information or to contribute, join us in the [A Series of Dice-Based Ev
 
 * * *
 
-Currently, this module is updated to work with Foundry VTT v10.x/PF2e System v4.5+ and includes:
+Currently, this module is updated to work with **Foundry VTT v13** and includes:
  * All Converted NPC's plus a couple of variants for all 6 chapters
  * A few loot actors for Chapter 3 & 4
  * Most Scenes (with walls and lights) for Chapters 3-4

@@ -1,14 +1,14 @@
 {
   "id": "pf2e-conversion-rotrl",
   "name": "pf2e-conversion-rotrl",
-  "title": "PF2e Conversion - Rise of the Runelords",
-  "description": "A module containing Scenes and PF2e conversions of creatures from Rise of the Runelords.",
-  "version": "1.0.0",
+  "title": "PF2e Conversion - Rise of the Runelords (v13)",
+  "description": "A module containing Scenes and PF2e conversions of creatures from Rise of the Runelords. Updated for Foundry v13. Originally created by JamzTheMan.",
+  "version": "2.0.0",
   "library": "false",
   "manifestPlusVersion": "1.0.0",
   "compatibility": {
-    "minimum": "10",
-    "verified": "10"
+    "minimum": "13",
+    "verified": "13"
   },
   "packs": [
     {
@@ -176,7 +176,11 @@
   ],
   "authors": [
     {
-      "name": "JamzTheMan",
+      "name": "Jeff Owens",
+      "url": "https://github.com/jeffisowens/pf2e-conversion-rotrl"
+    },
+    {
+      "name": "JamzTheMan (Original Author)",
       "url": "https://github.com/JamzTheMan/pf2e-conversion-rotrl",
       "discord": "Jamz#7942"
     }
@@ -185,9 +189,9 @@
   "esmodules": [
     "/scripts/module.js"
   ],
-  "url": "https://github.com/JamzTheMan/pf2e-conversion-rotrl",
-  "manifest": "https://github.com/JamzTheMan/pf2e-conversion-rotrl/releases/latest/download/module.json",
-  "download": "https://github.com/JamzTheMan/pf2e-conversion-rotrl/releases/download/1.0.0/module.zip",
+  "url": "https://github.com/jeffisowens/pf2e-conversion-rotrl",
+  "manifest": "https://github.com/jeffisowens/pf2e-conversion-rotrl/releases/latest/download/module.json",
+  "download": "https://github.com/jeffisowens/pf2e-conversion-rotrl/releases/download/2.0.0/module.zip",
   "media": [
     {
       "type": "icon",
